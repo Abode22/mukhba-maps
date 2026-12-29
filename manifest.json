@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "format": "webp",
+ "url": "tiles/{region}/{z}/{x}/{y}.webp",
+ "regions": {
+  "aureus-sea": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 3074
+  },
+  "avinoleum": {
+   "maxZoom": 4,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 4096,
+   "tiles": 341
+  },
+  "beohr-waters": {
+   "maxZoom": 4,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 4096,
+   "tiles": 341
+  },
+  "chronorift-metropolis": {
+   "maxZoom": 4,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 4096,
+   "tiles": 341
+  },
+  "dimmr-plains": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 2139
+  },
+  "fabricatorium": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 2223
+  },
+  "lahai-roi": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 5061
+  },
+  "main": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 5461
+  },
+  "mengzhou": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 1352
+  },
+  "riccioli-island": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 5461
+  },
+  "rinascita": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 5461
+  },
+  "roya-frostlands": {
+   "maxZoom": 5,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 8192,
+   "tiles": 429
+  },
+  "sanguis": {
+   "maxZoom": 5,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 8192,
+   "tiles": 825
+  },
+  "septimont": {
+   "maxZoom": 5,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 8192,
+   "tiles": 1365
+  },
+  "sierra-buffalo": {
+   "maxZoom": 6,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 16384,
+   "tiles": 3074
+  },
+  "simulacrum-nexus": {
+   "maxZoom": 4,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 4096,
+   "tiles": 341
+  },
+  "tethys-deep": {
+   "maxZoom": 4,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 4096,
+   "tiles": 341
+  },
+  "vault-underground": {
+   "maxZoom": 4,
+   "minZoom": 0,
+   "tileSize": 256,
+   "size": 4096,
+   "tiles": 341
+  }
+ }
+}
