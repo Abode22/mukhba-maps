@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "format": "webp",
  "url": "tiles/{region}/{z}/{x}/{y}.webp",
  "regions": {
@@ -12,10 +12,11 @@
   },
   "avinoleum": {
    "maxZoom": 4,
-   "minZoom": 0,
+   "minZoom": 1,
    "tileSize": 256,
    "size": 4096,
-   "tiles": 341
+   "tiles": 340,
+   "source": "wuwa4.0"
   },
   "beohr-waters": {
    "maxZoom": 4,
@@ -32,11 +33,12 @@
    "tiles": 341
   },
   "dimmr-plains": {
-   "maxZoom": 6,
-   "minZoom": 0,
+   "maxZoom": 5,
+   "minZoom": 2,
    "tileSize": 256,
-   "size": 16384,
-   "tiles": 2139
+   "size": 8192,
+   "tiles": 534,
+   "source": "wuwa4.0"
   },
   "fabricatorium": {
    "maxZoom": 6,
@@ -46,11 +48,12 @@
    "tiles": 2223
   },
   "lahai-roi": {
-   "maxZoom": 6,
-   "minZoom": 0,
+   "maxZoom": 4,
+   "minZoom": 1,
    "tileSize": 256,
-   "size": 16384,
-   "tiles": 5061
+   "size": 4096,
+   "tiles": 324,
+   "source": "wuwa4.0"
   },
   "main": {
    "maxZoom": 6,
@@ -60,11 +63,12 @@
    "tiles": 5461
   },
   "mengzhou": {
-   "maxZoom": 6,
-   "minZoom": 0,
+   "maxZoom": 5,
+   "minZoom": 2,
    "tileSize": 256,
-   "size": 16384,
-   "tiles": 1352
+   "size": 8192,
+   "tiles": 341,
+   "source": "wuwa4.0"
   },
   "riccioli-island": {
    "maxZoom": 6,
@@ -74,18 +78,20 @@
    "tiles": 5461
   },
   "rinascita": {
-   "maxZoom": 6,
-   "minZoom": 0,
+   "maxZoom": 4,
+   "minZoom": 1,
    "tileSize": 256,
-   "size": 16384,
-   "tiles": 5461
+   "size": 4096,
+   "tiles": 340,
+   "source": "wuwa4.0"
   },
   "roya-frostlands": {
    "maxZoom": 5,
-   "minZoom": 0,
+   "minZoom": 2,
    "tileSize": 256,
    "size": 8192,
-   "tiles": 429
+   "tiles": 426,
+   "source": "wuwa4.0"
   },
   "sanguis": {
    "maxZoom": 5,
@@ -95,11 +101,12 @@
    "tiles": 825
   },
   "septimont": {
-   "maxZoom": 5,
-   "minZoom": 0,
+   "maxZoom": 4,
+   "minZoom": 1,
    "tileSize": 256,
-   "size": 8192,
-   "tiles": 1365
+   "size": 4096,
+   "tiles": 340,
+   "source": "wuwa4.0"
   },
   "sierra-buffalo": {
    "maxZoom": 6,
@@ -110,10 +117,11 @@
   },
   "simulacrum-nexus": {
    "maxZoom": 4,
-   "minZoom": 0,
+   "minZoom": 1,
    "tileSize": 256,
    "size": 4096,
-   "tiles": 341
+   "tiles": 340,
+   "source": "wuwa4.0"
   },
   "tethys-deep": {
    "maxZoom": 4,
@@ -128,6 +136,14 @@
    "tileSize": 256,
    "size": 4096,
    "tiles": 341
+  },
+  "huanglong": {
+   "maxZoom": 5,
+   "minZoom": 2,
+   "tileSize": 256,
+   "size": 8192,
+   "tiles": 1360,
+   "source": "wuwa4.0"
   }
  }
 }
